@@ -1,38 +1,50 @@
-.App {
-  text-align: center;
+body{
+  font-family: Arial;
+  background:#f4f6f9;
 }
 
-.App-logo {
-  height: 40vmin;
-  pointer-events: none;
+.container{
+  width:800px;
+  margin:auto;
+  text-align:center;
 }
 
-@media (prefers-reduced-motion: no-preference) {
-  .App-logo {
-    animation: App-logo-spin infinite 20s linear;
-  }
+h1{
+  margin-bottom:20px;
 }
 
-.App-header {
-  background-color: #282c34;
-  min-height: 100vh;
-  display: flex;
-  flex-direction: column;
-  align-items: center;
-  justify-content: center;
-  font-size: calc(10px + 2vmin);
-  color: white;
+.form input{
+  padding:8px;
+  margin:5px;
 }
 
-.App-link {
-  color: #61dafb;
+button{
+  padding:6px 12px;
+  margin:5px;
+  cursor:pointer;
 }
 
-@keyframes App-logo-spin {
-  from {
-    transform: rotate(0deg);
-  }
-  to {
-    transform: rotate(360deg);
-  }
+.search{
+  margin:20px;
+  padding:8px;
+  width:300px;
+}
+
+table{
+  width:100%;
+  border-collapse:collapse;
+}
+
+th, td{
+  border:1px solid #ccc;
+  padding:10px;
+}
+
+th{
+  background:#333;
+  color:white;
+}
+
+tr:nth-child(even){
+  background:#f2f2f2;
 }
